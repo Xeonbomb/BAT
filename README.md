@@ -2,9 +2,9 @@
 
 A browser-based Property & Casualty learning adventure for Kansas. The learner follows BAT through fifteen lessons, studies the supplied manual, and completes CAT's final assessment.
 
-**Play online:** <https://branamops.github.io/BAT/>
+**Play online:** <https://Xeonbombeonbomb.github.io/BAT/>
 
-**Source repository:** <https://github.com/BranamOps/BAT>
+**Source repository:** <https://github.com/Xeonbomb/BAT>
 
 ## Meet BAT
 
